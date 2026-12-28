@@ -1,1 +1,7 @@
-# gate5
+# Gate 5, Bombay 1995
+
+A 1995 flight simulator for the browser: Air India TriStar, Indian Airlines A310 and Alliance Air ATR 42 over India.
+
+Plain web files, no build step. Serve the folder over HTTPS and open `index.html`. "Download the game" keeps everything on the device; "Install as an app" gives it its own window, and it then works offline.
+
+A fan project, not connected with any airline or manufacturer. Road lines © OpenStreetMap contributors (ODbL). Uses three.js (MIT) and Google Fonts typefaces (OFL).
