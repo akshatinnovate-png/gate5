@@ -1,6 +1,6 @@
 # Gate 5, Bombay 1995
 
-A 1995 flight simulator for the browser: Air India TriStar and 747, Indian Airlines A300 and Alliance Air ATR 42 over India.
+A 1995 flight simulator for the browser: Air India TriStar and 747, Indian Airlines A300 and 737-200 freighter, and Alliance Air ATR 42 over India.
 
 Plain web files, no build step. Serve the folder over HTTPS and open `index.html`. "Download the game" keeps everything on the device; "Install as an app" gives it its own window, and it then works offline.
 
